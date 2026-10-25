@@ -1,0 +1,8 @@
+# Older resumes and personal supporting documents stay local.
+/resumes/archive/
+/resumes/references/
+/resumes/records/
+
+# macOS metadata and temporary Microsoft Office files.
+.DS_Store
+~$*

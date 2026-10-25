@@ -15,7 +15,7 @@
   <a href="https://logcho.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/logcho04/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:lschoi@smu.edu">Email</a> &nbsp;·&nbsp;
-  <a href="./choi_logan.pdf">Résumé</a>
+  <a href="./www/public/resume.pdf">Résumé</a>
 </p>
 
 <p align="center"><sub>Open to new-grad software engineering roles.</sub></p>
