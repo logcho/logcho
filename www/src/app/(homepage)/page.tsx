@@ -1,9 +1,8 @@
-import Main from "./_components/Main";
+// Rebuild once a day so the commit-history self-portrait stays current.
+export const revalidate = 86400;
+
+import Exhibition from "./_components/Exhibition";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col min-h-screen w-full">
-      <Main />
-    </div>
-  );
+  return <Exhibition />;
 }
