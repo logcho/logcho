@@ -30,6 +30,15 @@ export const profile = {
   github: "https://github.com/logcho",
   linkedin: "https://www.linkedin.com/in/logcho04/",
   resumeHref: "/resume.pdf",
+  // Exhibition homepage copy
+  statement: ["I make things", "to find out", "what happens."],
+  portraitNote: "Engineer. Takes things apart to see how they work, then builds new ones to see what happens.",
+  portraitTitle: "Self-portrait, 2024 — ongoing",
+  portraitMedium: "Commits on screen. One square per day; the lighter it is, the more I built.",
+  githubUser: "logcho",
+  // Leave null to draw the self-portrait from GitHub commit history.
+  // To use a photo instead, put it in public/ and set its path, e.g. "/portrait.jpg".
+  portrait: null as string | null,
 }
 
 export const experience = [
@@ -75,6 +84,10 @@ export const projects = [
     stack: ["TypeScript", "Next.js", "Expo", "Supabase", "PostgreSQL", "AWS Lambda", "Paystack"],
     href: "https://rentkhaya.com/",
     linkLabel: "rentkhaya.com",
+    title: "Khaya Rewards",
+    medium: "TypeScript, Next.js, Expo, Supabase",
+    caption:
+      "A property management platform with automated tenant onboarding and rent splitting between landlords and tenants. Used by 3 landlords and 23 tenants, with R124k+ processed.",
   },
   {
     slug: "drone-radio-bridge",
@@ -85,6 +98,10 @@ export const projects = [
     stack: ["C++", "CMake", "Serial I/O", "ROS2"],
     href: "https://github.com/logcho/drone-radio-bridge",
     linkLabel: "github/drone-radio-bridge",
+    title: "Radio Bridge",
+    medium: "C++, CMake, ROS2",
+    caption:
+      "A C++ radio bridge that consolidates asynchronous UART links so a drone and a ground rover can stream sensor data and share coordinates in under 20 ms. Built for the Raytheon autonomy competition.",
   },
   {
     slug: "recursive-language-model",
@@ -95,6 +112,24 @@ export const projects = [
     stack: ["Python", "LangGraph", "Next.js", "FastAPI", "Docker", "E2B", "Modal"],
     href: "https://github.com/logcho/recursive-language-model",
     linkLabel: "github/recursive-language-model",
+    title: "Recursive Language Model",
+    medium: "Python, LangGraph, Next.js",
+    caption:
+      "A stateful LangGraph pipeline for recursive language models, with pluggable sandboxes (Docker, Modal, E2B) and a real-time visualizer that traces each layer of execution.",
+  },
+  {
+    slug: "world-tycoon",
+    name: "World Tycoon",
+    description:
+      "Web3 city-building simulator on Cartesi Layer 2 with a GraphQL interface for event-driven gameplay.",
+    metric: "1M+ transactions · $10k grant",
+    stack: ["Cartesi", "GraphQL", "Alchemy RPC", "TypeScript"],
+    href: "https://github.com/logcho",
+    linkLabel: "github/logcho",
+    title: "World Tycoon, 2024–25",
+    medium: "Cartesi L2, GraphQL",
+    caption:
+      "A city-building game on Cartesi Layer 2 with a GraphQL interface for event-driven gameplay. Processed 1M+ transactions at sub-second latency; funded by a $10,000 grant.",
   },
 ]
 
@@ -116,3 +151,14 @@ export const skills = [
     values: ["Pandas", "NumPy", "Seaborn", "Matplotlib", "scikit-learn", "TensorFlow/Keras"],
   },
 ]
+
+// Curriculum vitae, as shown on the exhibition homepage
+export const cv = {
+  positions: [
+    { years: "2026", org: "OAISIS", detail: ", Dallas. AI Solutions Engineer." },
+    { years: "2026", org: "Southern Methodist University", detail: ", Dallas. Undergraduate Research Fellow, computer vision." },
+    { years: "2024–25", org: "World Tycoon", detail: ", Dallas. Founder; designed and built the game." },
+  ],
+  grants: [{ years: "2024–25", text: "Cartesi grant, $10,000, for World Tycoon." }],
+  education: [{ years: "2027", text: "B.S. Computer Science and Data Science, Southern Methodist University (expected)." }],
+}

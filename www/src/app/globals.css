@@ -256,3 +256,67 @@ h1 > span { font-weight: 400; }
   .intro-description { margin-top: 18px; margin-bottom: 26px; }
   .panel-content { min-height: 130px; }
 }
+
+/* Exhibition — the homepage as a quiet white-wall gallery. */
+body:has(.exhibition) { background: #F4F3EF; }
+.exhibition {
+  --wall: #F4F3EF; --ink: #141414; --muted: #6B6862; --rule: #D6D3CB;
+  --serif: var(--font-newsreader), Georgia, serif;
+  background: var(--wall); color: var(--ink);
+  font-family: var(--font-instrument-sans), system-ui, sans-serif;
+  font-size: 13px; line-height: 1.55;
+}
+.exhibition a { color: var(--ink); border-bottom: 1px solid var(--ink); transition: color .2s, border-color .2s; }
+.exhibition a:hover { color: var(--muted); border-color: var(--muted); }
+.exhibition :focus-visible { outline: 1px solid var(--ink); outline-offset: 4px; }
+.exhibition h1, .exhibition h2, .exhibition h3, .exhibition p, .exhibition dl, .exhibition dd { margin: 0; }
+.sr-svg { position: absolute; }
+.ex-muted { color: var(--muted); font-size: 13px; font-weight: 400; }
+.ex-serif { font-family: var(--serif); font-style: italic; }
+.ex-header { display: flex; justify-content: space-between; gap: 24px; padding: 32px 6vw; }
+.ex-entrance { min-height: min(880px, 100svh); padding: 120px 6vw 160px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 48px; box-sizing: border-box; }
+.ex-portrait { position: relative; width: 340px; max-width: 100%; aspect-ratio: 4 / 5; box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); background: #2A2927; overflow: hidden; }
+.ex-portrait svg { display: block; width: 100%; height: 100%; }
+.ex-portrait img { object-fit: cover; filter: grayscale(1) contrast(1.05); }
+.ex-label { width: 220px; padding-bottom: 4px; }
+.ex-label .ex-serif { font-size: 17px; }
+.ex-label p { margin: 12px 0 16px; }
+.ex-label .ex-serif + .ex-muted { margin-top: 2px; }
+.ex-label > .ex-serif:not(:first-child) { font-size: 14px; }
+.ex-statement { padding: 200px 6vw 280px; }
+.ex-statement h1 { margin-left: 33%; max-width: 760px; font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4.6vw, 68px); line-height: 1.08; letter-spacing: -.01em; }
+.ex-statement em { font-style: italic; }
+.ex-works { padding: 80px 6vw 120px; display: flex; flex-direction: column; gap: 240px; }
+.ex-work { margin: 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px; }
+.ex-work:nth-child(4n+1) { margin-left: 10%; }
+.ex-work:nth-child(4n+2) { margin-left: 46%; }
+.ex-work:nth-child(4n+3) { margin-left: 18%; }
+.ex-work:nth-child(4n+4) { margin-left: 40%; }
+.plate { width: min(400px, 100%); height: auto; display: block; box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); }
+.ex-work figcaption { width: 260px; }
+.ex-title { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.2; margin-top: 4px !important; }
+.ex-work p { margin: 14px 0; }
+.ex-cv { margin: 120px 6vw 0; padding: 16px 0 200px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 48px; }
+.ex-cv > div:first-child { flex: 1 1 200px; }
+.ex-cv-body { flex: 3 1 560px; display: flex; flex-direction: column; gap: 40px; }
+.ex-cv h3 { margin-bottom: 12px; }
+.ex-cv-rows { display: grid; grid-template-columns: 120px minmax(0, 1fr); row-gap: 8px; font-size: 15px; }
+.ex-cv-rows .ex-serif { font-size: 16px; }
+.ex-footer { padding: 160px 6vw 48px; text-align: center; }
+.exhibition .ex-email { display: inline-block; margin-top: 16px; font-family: var(--serif); font-style: italic; font-size: clamp(32px, 3.4vw, 48px); border: 0; }
+.ex-links { display: flex; justify-content: center; gap: 32px; margin-top: 200px; }
+.exhibition .ex-links a { color: var(--muted); border-color: var(--rule); }
+.exhibition .ex-links a:hover { color: var(--ink); border-color: var(--ink); }
+@media (max-width: 900px) {
+  .ex-entrance { padding: 64px 6vw 96px; justify-content: flex-start; }
+  .ex-statement { padding: 120px 6vw 160px; }
+  .ex-statement h1 { margin-left: 0; }
+  .ex-works { gap: 140px; }
+  .ex-work:nth-child(n) { margin-left: 0; gap: 24px; }
+  .ex-work figcaption { width: 100%; max-width: 400px; }
+  .ex-cv { gap: 0; }
+  .ex-cv > div:first-child { display: none; }
+  .ex-cv-body { flex-basis: 100%; }
+  .ex-cv-rows { grid-template-columns: 80px minmax(0, 1fr); }
+  .ex-links { margin-top: 120px; }
+}
