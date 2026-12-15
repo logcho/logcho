@@ -51,6 +51,18 @@ export const profile = {
 
 export const experience = [
   {
+    org: "AT&T x Southern Methodist University",
+    role: "Project Manager",
+    dates: "Aug 2026 – Present",
+    location: "Dallas, TX",
+    summary:
+      "Leading a capstone with AT&T stakeholders, turning AI governance requirements into workflows; building a React and TypeScript prototype for AI use case intake, risk classification and review routing.",
+    bullets: [
+      "Coordinate capstone scope, priorities, and deliverables with AT&T stakeholders, translating governance requirements into application workflows and technical specifications.",
+      "Develop a React and TypeScript prototype for AI use case intake, risk classification, and review routing, with an interactive architecture editor and inventory-grounded AI assistant.",
+    ],
+  },
+  {
     org: "OAISIS",
     role: "AI Solutions Engineer",
     dates: "Jun 2026 – Aug 2026",
