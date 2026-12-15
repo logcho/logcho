@@ -3,9 +3,11 @@ import { experience, profile, projects } from "@/lib/content"
 import SectionNav from "./SectionNav"
 import Thumb from "./Thumb"
 
-// "Jun 2026 – Aug 2026" → "Jun – Aug 2026"; spans across years show the years only.
+// "Jun 2026 – Aug 2026" → "Jun – Aug 2026"; spans across years show the years only;
+// open-ended roles keep their start, e.g. "Aug 2026 – Present".
 function shortDates(dates: string) {
   const [start, end] = dates.split("–").map((d) => d.trim().split(" "))
+  if (end.length === 1) return `${start.join(" ")} – ${end[0]}`
   if (start[1] === end[1]) return `${start[0]} – ${end[0]} ${end[1]}`
   return `${start[1]} – ${end[1]}`
 }
@@ -61,7 +63,7 @@ export default function Profile() {
               <article key={job.org} className="pf-row">
                 <p className="pf-meta">{shortDates(job.dates)}</p>
                 <div>
-                  <h3>{job.role} · {job.org === "Southern Methodist University" ? "SMU" : job.org}</h3>
+                  <h3>{job.role} · {job.org.replace("Southern Methodist University", "SMU")}</h3>
                   <p className="pf-body">{job.summary}</p>
                 </div>
               </article>
