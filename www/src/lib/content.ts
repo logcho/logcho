@@ -39,6 +39,14 @@ export const profile = {
   // Leave null to draw the self-portrait from GitHub commit history.
   // To use a photo instead, put it in public/ and set its path, e.g. "/portrait.jpg".
   portrait: null as string | null,
+  // Two-column profile homepage copy
+  title: "Software Engineer",
+  intro: "I like making things: full-stack products, embedded systems and the backends behind them.",
+  about: [
+    "I'm studying Computer Science and Data Science at **Southern Methodist University** in Dallas, graduating in May 2027. Most of what I build starts as a question about how something works.",
+    "Recently I've built a rent platform used by real landlords and tenants, a focus timer that turns hours worked into an idle RPG, a radio bridge that keeps a drone and a ground rover in sync, and a multi-agent system that runs sales workflows on its own at **OAISIS**.",
+  ],
+  availability: "Open to new-grad roles · May 2027",
 }
 
 export const experience = [
@@ -47,6 +55,8 @@ export const experience = [
     role: "AI Solutions Engineer",
     dates: "Jun 2026 – Aug 2026",
     location: "Dallas, TX",
+    summary:
+      "Built a cron-scheduled multi-agent system that runs outbound sales and inbound communications, with lead discovery from company context graphs and B2B data APIs.",
     bullets: [
       "Engineered a multi-agent governance system, scheduled via cron, to run fully autonomous go-to-market workflows across outbound sales and inbound communications.",
       "Automated real-time lead discovery and account matching by traversing company context graphs and integrating B2B intelligence APIs.",
@@ -57,6 +67,7 @@ export const experience = [
     role: "Undergraduate Research Fellow",
     dates: "Jun 2026 – Aug 2026",
     location: "Dallas, TX",
+    summary: "Evaluated V-JEPA2 for latent representation learning; built training pipelines across CUDA and MPS.",
     bullets: [
       "Explored Joint-Embedding Predictive Architectures (V-JEPA2) to evaluate methods for continuous latent representation learning.",
       "Designed experimental pipelines for non-generative vision models, dispatching compute across CUDA and MPS to accelerate training.",
@@ -67,6 +78,7 @@ export const experience = [
     role: "Founder & Lead Engineer",
     dates: "Jun 2024 – Jun 2025",
     location: "Dallas, TX",
+    summary: "City-building game on Cartesi Layer 2. $10,000 grant; 1M+ token transactions at sub-second latency.",
     bullets: [
       "Built a Web3 city-building simulator on Cartesi Layer 2, funded by a competitive $10,000 grant, with a GraphQL interface for event-driven gameplay.",
       "Ran a decentralized backend processing 1M+ live token transactions via Alchemy RPC at sub-1s latency.",
@@ -120,6 +132,7 @@ export const projects = [
   },
   {
     slug: "world-tycoon",
+    image: "/works/world-tycoon.jpg",
     name: "World Tycoon",
     description:
       "Web3 city-building simulator on Cartesi Layer 2 with a GraphQL interface for event-driven gameplay.",

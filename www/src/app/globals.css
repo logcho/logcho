@@ -322,3 +322,72 @@ body:has(.exhibition) { background: #F4F3EF; }
   .ex-cv-rows { grid-template-columns: 80px minmax(0, 1fr); }
   .ex-links { margin-top: 120px; }
 }
+
+/* Profile — dark two-column homepage. */
+body:has(.profile) { background: #0A0A0A; }
+.profile {
+  --bg: #0A0A0A; --ink: #EDEDED; --body: #B8B8B8; --muted: #9A9A9A; --dim: #555; --edge: #262626;
+  background: var(--bg); color: var(--ink); min-height: 100vh;
+  font-family: var(--font-geist-sans), system-ui, sans-serif; font-size: 15px; line-height: 1.6;
+}
+.profile a { color: var(--ink); text-decoration: none; transition: color .15s; }
+.profile a:hover { color: #fff; }
+.pf-wrap {
+  max-width: 1200px; margin: 0 auto; padding: 96px 48px;
+  display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 64px 96px;
+}
+.pf-side {
+  position: sticky; top: 96px; align-self: start;
+  display: flex; flex-direction: column; gap: 40px;
+}
+.pf-side h1 { margin: 0; font-size: 48px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; }
+.pf-title { margin: 12px 0 0; font-size: 18px; }
+.pf-intro { margin: 16px 0 0; max-width: 340px; color: var(--muted); }
+.pf-nav { display: flex; flex-direction: column; gap: 14px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.profile .pf-nav a { display: flex; align-items: center; gap: 16px; color: var(--muted); width: max-content; }
+.pf-nav a span { width: 32px; height: 1px; background: var(--dim); transition: width .2s, background .2s; }
+.profile .pf-nav a[aria-current], .profile .pf-nav a:hover { color: var(--ink); }
+.pf-nav a[aria-current] span, .pf-nav a:hover span { width: 64px; background: var(--ink); }
+.pf-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; }
+.pf-status { margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.pf-status span { width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
+
+.pf-main { min-width: 0; display: flex; flex-direction: column; gap: 96px; }
+.pf-main section { scroll-margin-top: 96px; }
+.pf-about { display: flex; flex-direction: column; gap: 16px; color: var(--body); }
+.pf-about p { margin: 0; }
+.pf-about strong { color: var(--ink); font-weight: 400; }
+.pf-list { display: flex; flex-direction: column; gap: 40px; }
+.pf-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.pf-row { display: grid; grid-template-columns: 140px minmax(0, 1fr); column-gap: 24px; }
+.pf-row h3 { margin: 0; font-size: 15px; font-weight: 500; }
+.pf-meta { margin: 0; padding-top: 3px; font-family: var(--font-geist-mono), monospace; font-size: 12px; color: var(--muted); text-transform: uppercase; }
+.pf-body { margin: 8px 0 0; color: var(--muted); }
+.pf-tags { margin: 8px 0 0; font-family: var(--font-geist-mono), monospace; font-size: 12px; color: var(--muted); text-transform: uppercase; }
+.pf-more { font-weight: 500; width: max-content; }
+.pf-url { margin: 4px 0 0; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.pf-live { color: var(--ink); }
+.pf-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); }
+.pf-project:hover .pf-url { text-decoration: underline; text-underline-offset: 3px; }
+.pf-thumb { display: block; width: 140px; height: 175px; object-fit: cover; object-position: top; border-radius: 4px; border: 1px solid var(--edge); transition: border-color .2s; }
+.pf-project:hover .pf-thumb { border-color: #4A4A4A; }
+.pf-project h3 span { display: inline-block; transition: transform .2s; }
+.pf-project:hover h3 span { transform: translate(2px, -2px); }
+.pf-foot { font-size: 13px; color: #8A8A8A; }
+
+@media (max-width: 900px) {
+  .pf-wrap { grid-template-columns: minmax(0, 1fr); padding: 64px 24px; }
+  .pf-side { position: static; }
+  .pf-nav { display: none; }
+  .pf-main { gap: 72px; }
+}
+@media (max-width: 520px) {
+  .pf-side h1 { font-size: 40px; }
+  .pf-row { grid-template-columns: 96px minmax(0, 1fr); column-gap: 16px; }
+  .pf-thumb { width: 96px; height: 120px; }
+  .pf-meta { grid-column: 1 / -1; padding: 0 0 6px; }
+  .pf-row:has(.pf-meta) > div { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile *, .profile a { transition: none !important; }
+}
