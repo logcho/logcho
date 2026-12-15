@@ -92,7 +92,6 @@ export const projects = [
   },
   {
     slug: "drone-radio-bridge",
-    image: "/works/drone-radio-bridge.jpg",
     name: "UAV & UGV Radio Bridge",
     description:
       "Custom C++ radio bridge built for the Raytheon drone competition, consolidating asynchronous UART comms to stream sensor data and synchronize multi-agent coordinates.",
@@ -107,7 +106,6 @@ export const projects = [
   },
   {
     slug: "recursive-language-model",
-    image: "/works/recursive-language-model.jpg",
     name: "Recursive Language Model",
     description:
       "Stateful LangGraph pipeline for Recursive Language Models with a pluggable sandbox runtime across Docker, Modal, and E2B, plus a real-time visualizer tracing execution over SSE.",
@@ -122,7 +120,6 @@ export const projects = [
   },
   {
     slug: "world-tycoon",
-    image: "/works/world-tycoon.jpg",
     name: "World Tycoon",
     description:
       "Web3 city-building simulator on Cartesi Layer 2 with a GraphQL interface for event-driven gameplay.",
