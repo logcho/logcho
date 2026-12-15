@@ -56,7 +56,7 @@ export default async function Exhibition() {
           <figure key={project.slug} className="ex-work">
             {project.image ? (
               <a className="ex-shot" href={project.href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
-                <Image src={project.image} alt="" width={880} height={1100} sizes="(max-width: 900px) 88vw, 400px" />
+                <Image src={project.image} alt="" width={1660} height={2076} quality={90} sizes="(max-width: 900px) 88vw, 400px" />
               </a>
             ) : (
               <Plate slug={project.slug} />
