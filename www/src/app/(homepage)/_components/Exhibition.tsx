@@ -54,7 +54,13 @@ export default async function Exhibition() {
       <section className="ex-works" aria-label="Selected works">
         {projects.map((project, i) => (
           <figure key={project.slug} className="ex-work">
-            <Plate slug={project.slug} />
+            {project.image ? (
+              <a className="ex-shot" href={project.href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
+                <Image src={project.image} alt="" width={880} height={1100} sizes="(max-width: 900px) 88vw, 400px" />
+              </a>
+            ) : (
+              <Plate slug={project.slug} />
+            )}
             <figcaption>
               <div className="ex-muted">{numerals[i]}</div>
               <h2 className="ex-title">{project.title}</h2>
