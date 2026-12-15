@@ -132,6 +132,21 @@ export const projects = [
     caption:
       "A city-building game on Cartesi Layer 2 with a GraphQL interface for event-driven gameplay. Processed 1M+ transactions at sub-second latency; funded by a $10,000 grant.",
   },
+  {
+    slug: "gamify",
+    image: "/works/gamify.jpg",
+    name: "Hoursworn",
+    description:
+      "Focus timer wrapped in an idle RPG: your hero fights only while the timer runs, and friends compete on leaderboards and day-long duels that count hours worked and nothing else. Plain JavaScript with no build step, with accounts, groups and cloud saves behind Supabase row-level security.",
+    metric: "No build step · plays fully offline",
+    stack: ["JavaScript", "Supabase", "PostgreSQL", "Pyodide", "Vercel"],
+    href: "https://www.hoursworn.com",
+    linkLabel: "hoursworn.com",
+    title: "Hoursworn",
+    medium: "JavaScript, Supabase, Pyodide",
+    caption:
+      "A focus timer wrapped in an idle RPG: the hero fights only while the timer runs. Friends compete on leaderboards and day-long duels that count hours worked and nothing else, with cloud saves behind Supabase row-level security.",
+  },
 ]
 
 export const skills = [
