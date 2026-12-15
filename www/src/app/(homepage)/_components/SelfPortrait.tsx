@@ -6,7 +6,7 @@ import type { ContributionDay } from "@/lib/github-contributions"
 const W = 340
 const H = 425
 const PAD = 22
-const tones = ["#34332F", "#5A5853", "#8A8780", "#BDBAB2", "#EEEBE4"]
+const tones = ["#1B1B1A", "#5A5853", "#8A8780", "#BDBAB2", "#EEEBE4"]
 
 export default function SelfPortrait({ days }: { days: ContributionDay[] }) {
   const innerW = W - PAD * 2
@@ -36,7 +36,7 @@ export default function SelfPortrait({ days }: { days: ContributionDay[] }) {
 
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label}>
-      <rect width={W} height={H} fill="#2A2927" />
+      <rect width={W} height={H} fill="#000" />
       {paths.map((d, level) => d.length > 0 && <path key={level} d={d.join("")} fill={tones[level]} />)}
       <rect width={W} height={H} filter="url(#grain)" />
     </svg>
