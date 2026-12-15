@@ -294,8 +294,7 @@ body:has(.exhibition) { background: #F4F3EF; }
 .ex-work:nth-child(4n+4) { margin-left: 40%; }
 .plate { width: min(400px, 100%); height: auto; display: block; box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); }
 .exhibition .ex-shot { display: block; width: min(400px, 100%); border: 0; box-shadow: 0 30px 60px -30px rgba(0,0,0,.35); overflow: hidden; background: #000; }
-.ex-shot img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.08); transition: filter .5s ease; }
-.ex-work:hover .ex-shot img { filter: grayscale(0) contrast(1); }
+.ex-shot img { display: block; width: 100%; height: auto; }
 .ex-work figcaption { width: 260px; }
 .ex-title { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.2; margin-top: 4px !important; }
 .ex-work p { margin: 14px 0; }
